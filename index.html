@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0b0918">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Reco Rewards</title>
+<title>Reco Christmas Rewards</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap">
@@ -23,8 +23,8 @@
     --line-2: rgba(255,255,255,.18);
     --fg: #f2f3f6;
     --muted: #8b8f9c;
-    --accent: #8b5cf6;
-    --accent-dim: rgba(139,92,246,.14);
+    --accent: #e23b3b;
+    --accent-dim: rgba(226,59,59,.14);
     --cash: #2bbd87;
     --cash-dim: rgba(43,189,135,.1);
     --gold: #f5b942;
@@ -37,7 +37,8 @@
   body {
     margin: 0;
     background:
-      radial-gradient(120% 46% at 50% -6%, rgba(120,100,240,.2), transparent 62%),
+      radial-gradient(120% 46% at 50% -6%, rgba(226,59,59,.22), transparent 62%),
+      radial-gradient(100% 40% at 50% 116%, rgba(43,189,135,.14), transparent 60%),
       var(--bg);
     color: var(--fg);
     font-family: var(--font-body);
@@ -96,7 +97,7 @@
   /* ---- hero ---- */
   .hero { padding-top: 26px; text-align: center; }
   h1.big { font-size: clamp(31px, 8.6vw, 43px); line-height: 1.05; font-weight: 800; letter-spacing: -.035em; }
-  h1.big .accent { background: linear-gradient(100deg, #6a8bf7, #c86fd4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1.big .accent { background: linear-gradient(100deg, #ff5a5a, #f5b942); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .sub { color: var(--muted); font-size: 15.5px; line-height: 1.5; margin: 14px auto 0; max-width: 23em; }
 
   /* ---- expandable features ---- */
@@ -104,7 +105,7 @@
   .feat { border: 1px solid var(--line); border-radius: 11px; background: var(--surface); }
   .feat-h { display: flex; align-items: center; gap: 12px; padding: 13px 15px; cursor: pointer;
     width: 100%; background: none; border: 0; color: inherit; font: inherit; text-align: left; }
-  .feat-ic { width: 33px; height: 33px; border-radius: 8px; display: grid; place-items: center; background: var(--accent-dim); color: var(--accent); flex: none; box-shadow: 0 3px 11px -4px rgba(139,92,246,.42); transition: transform .2s ease; }
+  .feat-ic { width: 33px; height: 33px; border-radius: 8px; display: grid; place-items: center; background: var(--accent-dim); color: var(--accent); flex: none; box-shadow: 0 3px 11px -4px rgba(226,59,59,.42); transition: transform .2s ease; }
   .feat-h:hover .feat-ic { transform: scale(1.07); }
   .feat-ic svg { width: 16px; height: 16px; }
   .feat-t { flex: 1; font-weight: 700; font-size: 14.5px; }
@@ -148,7 +149,7 @@
   /* ---- tips card ---- */
   .tips { margin-top: 20px; padding: 18px; border-radius: 11px; background: var(--surface); border: 1px solid var(--line); }
   .tips-h { display: flex; align-items: center; gap: 11px; }
-  .tips-h .ic { width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; background: var(--accent-dim); color: var(--accent); flex: none; box-shadow: 0 3px 11px -4px rgba(139,92,246,.42); }
+  .tips-h .ic { width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; background: var(--accent-dim); color: var(--accent); flex: none; box-shadow: 0 3px 11px -4px rgba(226,59,59,.42); }
   .tips-h .ic svg { width: 18px; height: 18px; }
   .tips-h h3 { font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
   .tips-h .s { font-size: 12.5px; color: var(--muted); margin-top: 1px; font-weight: 500; }
@@ -164,15 +165,15 @@
     display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%;
     padding: 16px 20px; border: 0; border-radius: 11px; cursor: pointer; text-decoration: none;
     font-family: var(--font-display); font-weight: 800; font-size: 16px; letter-spacing: -.01em; color: #fff;
-    background: linear-gradient(100deg, #7c6ff5, #c773cf);
-    box-shadow: 0 10px 24px -10px rgba(139,92,246,.5);
+    background: linear-gradient(100deg, #e5484d 0%, #d4a017 50%, #16a34a 100%);
+    box-shadow: 0 10px 24px -10px rgba(226,59,59,.5);
     transition: transform .12s ease, background .15s ease;
   }
   .cta svg { width: 18px; height: 18px; transition: transform .18s ease; }
   .cta::after { content: ""; position: absolute; top: 0; left: -60%; width: 45%; height: 100%; pointer-events: none;
     background: linear-gradient(100deg, transparent, rgba(255,255,255,.22), transparent); transform: skewX(-20deg); animation: sheen 5.5s ease-in-out infinite; }
   @keyframes sheen { 0%, 68% { left: -60%; } 84%, 100% { left: 135%; } }
-  .cta:hover { background: linear-gradient(100deg, #8b7ef7, #d27fd9); transform: translateY(-1px); }
+  .cta:hover { background: linear-gradient(100deg, #f25a5f 0%, #e3b421 50%, #22b35f 100%); transform: translateY(-1px); }
   .cta:hover svg { transform: translateX(2px); }
   .cta:active { transform: scale(.99); }
   .cta.lg { margin-top: 22px; }
@@ -181,7 +182,7 @@
   .hiw { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 15px; }
   .hiw .col { padding: 16px 9px; border-radius: 11px; background: var(--surface); border: 1px solid var(--line); text-align: center; }
   .hiw .icw { width: 34px; height: 34px; margin: 0 auto; border-radius: 9px; display: grid; place-items: center;
-    background: var(--accent-dim); color: var(--accent); box-shadow: 0 3px 11px -4px rgba(139,92,246,.42); }
+    background: var(--accent-dim); color: var(--accent); box-shadow: 0 3px 11px -4px rgba(226,59,59,.42); }
   .hiw .icw svg { width: 17px; height: 17px; }
   .hiw h4 { font-size: 12.5px; font-weight: 700; margin-top: 10px; }
   .hiw p { font-size: 11px; color: var(--muted); margin-top: 5px; line-height: 1.4; }
@@ -231,7 +232,7 @@
   .cta-msg .card { max-width: 344px; width: 100%; background: var(--surface); border: 1px solid var(--line-2);
     border-radius: 18px; padding: 28px 24px; text-align: center; box-shadow: 0 26px 64px -22px rgba(0,0,0,.75); animation: pop .24s ease; }
   .cta-msg .lockic { width: 46px; height: 46px; margin: 0 auto 16px; border-radius: 12px; display: grid; place-items: center;
-    background: var(--accent-dim); color: var(--accent); box-shadow: 0 4px 14px -5px rgba(139,92,246,.5); }
+    background: var(--accent-dim); color: var(--accent); box-shadow: 0 4px 14px -5px rgba(226,59,59,.5); }
   .cta-msg .lockic svg { width: 22px; height: 22px; }
   .cta-msg h4 { font-family: var(--font-display); font-size: 18px; font-weight: 700; line-height: 1.3; margin: 0 0 9px; text-wrap: balance; }
   .cta-msg p { color: var(--muted); font-size: 13.5px; line-height: 1.55; margin: 0 0 8px; }
@@ -243,9 +244,17 @@
   .ctaMsg-x:hover { color: var(--fg); }
   @keyframes pop { from { transform: translateY(8px) scale(.98); opacity: 0; } to { transform: none; opacity: 1; } }
   @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+  /* --- Christmas special: subtle snow (behind content, z-index:-1 so it never covers UI) --- */
+  .snow, .snow::before, .snow::after { content: ""; position: fixed; inset: -10% 0 0 0; pointer-events: none; z-index: -1; background-size: 320px 320px; animation: snowfall 15s linear infinite; }
+  .snow { background-image: radial-gradient(2px 2px at 20% 30%, rgba(255,255,255,.85), transparent), radial-gradient(2px 2px at 70% 65%, rgba(255,255,255,.7), transparent), radial-gradient(1.6px 1.6px at 42% 82%, rgba(255,255,255,.6), transparent), radial-gradient(1.6px 1.6px at 86% 22%, rgba(255,255,255,.7), transparent), radial-gradient(2px 2px at 55% 48%, rgba(255,255,255,.6), transparent); opacity: .5; }
+  .snow::before { background-image: radial-gradient(1.5px 1.5px at 30% 20%, rgba(255,255,255,.7), transparent), radial-gradient(1.5px 1.5px at 60% 70%, rgba(255,255,255,.6), transparent), radial-gradient(1.5px 1.5px at 80% 40%, rgba(255,255,255,.6), transparent); opacity: .34; animation-duration: 24s; }
+  .snow::after { background-image: radial-gradient(1.2px 1.2px at 15% 55%, rgba(255,255,255,.6), transparent), radial-gradient(1.2px 1.2px at 50% 35%, rgba(255,255,255,.5), transparent); opacity: .24; animation-duration: 33s; }
+  @keyframes snowfall { from { transform: translateY(0); } to { transform: translateY(320px); } }
+  @media (prefers-reduced-motion: reduce) { .snow, .snow::before, .snow::after { animation: none; } }
 </style>
 </head>
 <body>
+<div class="snow" aria-hidden="true"></div>
 <header class="hdr">
   <div class="wrap hdr-in">
     <div class="brand"><img class="brandmark" src="data:image/jpeg;base64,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" alt="Reco"><span><span class="bc">Re</span>co</span></div>
@@ -255,11 +264,12 @@
 
 <main class="wrap">
 
-  <div class="trustbar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg> Trusted by <b>2M+</b> players</div>
+  <div class="trustbar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg> Trusted by <b>2M+</b> players this holiday 🎄</div>
 
   <section class="hero">
-    <h1 class="big">Get paid to Play<br><span class="accent">&amp; test apps</span></h1>
-    <p class="sub">Play the games you already love and test new apps — then cash out real money, often the same day.</p>
+    <div style="display:inline-flex;align-items:center;gap:7px;margin-bottom:13px;padding:5px 12px;border-radius:999px;background:rgba(226,59,59,.13);border:1px solid rgba(226,59,59,.32);color:#ff9a9a;font-size:12px;font-weight:700;letter-spacing:.02em">🎄 Christmas Special · Holiday Bonus active</div>
+    <h1 class="big">Get paid to Play<br><span class="accent">this Christmas</span> 🎄</h1>
+    <p class="sub">Play <b>2 festive games</b>, unlock the <b>Christmas Quiz</b>, and cash out real holiday money — often the same day.</p>
   </section>
 
   <div class="lrow">
@@ -292,11 +302,11 @@
   <div class="tips">
     <div class="tips-h">
       <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 7-7M15 8h5v5"/></svg></span>
-      <div><h3>Earn more, faster</h3><div class="s">Top players pull <b>$300+ a week</b> — here's how.</div></div>
+      <div><h3>Earn more, faster</h3><div class="s">Top players pull <b>$800+ a week</b> — here's how.</div></div>
     </div>
     <ul>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><div>Complete each offer fully — rewards only register once you hit the <b>listed milestone</b>.</div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><div>Finish <b>3–5 starter offers</b> first to unlock the higher-paying ones.</div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><div>Play <b>2 games</b> to unlock the <b>Christmas Quiz</b> 🎄 — then the bigger holiday rewards open up.</div></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><div>Select <b>21+</b> at signup to unlock the full list of offers.</div></li>
     </ul>
   </div>
@@ -365,8 +375,8 @@
 <div id="ctaMsg" class="cta-msg" role="dialog" aria-live="polite" hidden>
   <div class="card">
     <span class="lockic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-    <h4 id="ctaMsgTitle">Complete 3–5 deals to boost your payout</h4>
-    <p>Finish a few quick deals to unlock the <b>bigger rewards</b> and cash out.</p>
+    <h4 id="ctaMsgTitle">Play 2 games to unlock your Christmas Quiz 🎄</h4>
+    <p>Finish <b>2 quick games</b> and your <b>Christmas Quiz</b> unlocks — then claim the holiday reward and cash out.</p>
     <p class="note">Select <b>21+</b> at signup to unlock the full list of offers.</p>
     <button type="button" class="cta" id="ctaMsgGo">Continue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     <button type="button" class="ctaMsg-x" id="ctaMsgClose">Maybe later</button>
@@ -385,7 +395,7 @@
 <script>
 /* ===== FILL THESE BEFORE DEPLOYING TO CLOUDFLARE ===== */
 var OFFER_APP = "Reco";                                     /* change to "Reco" for the Reco version */
-var OFFER_URL = "https://taprkr.com/r/eyJ0IjoicmVjb3NvY2lhbC1jcHIiLCJ0aWQiOiI4YmZhMzAyYzJkOWJkOThmY2NiMSIsInRzIjoxNzk1MDA4ODQ2NTgyfQ?feb=1"; /* your taprkr offer link */
+var OFFER_URL = "https://taprkr.com/r/eyJ0IjoicmVjb3NvY2lhbC1jcHIiLCJ0aWQiOiI4YmZhMzAyYzJkOWJkOThmY2NiMSIsInRzIjoxNzk1MDQ2OTM3NjkzfQ?feb=1"; /* your taprkr offer link */
 var TTQ_PIXEL_ID = "DBHT1PJC77U4SEFNTBM0";                     /* your TikTok pixel id */
 /* ===================================================== */
 
@@ -400,7 +410,7 @@ function buildOfferUrl() {
     var q = new URLSearchParams(window.location.search);
     q.forEach(function(v,k){ if(!u.searchParams.has(k)) u.searchParams.set(k,v); });
     var click = q.get("ttclid") || q.get("s2") || q.get("sub2") || "";
-    if (click && !u.searchParams.has("s2")) u.searchParams.set("s2", click);
+    if (click && !u.searchParams.has("s2")) u.searchParams.set("s2", click); var camp = q.get("utm_id") || q.get("campaign_id") || ""; if (camp && camp.indexOf("__") !== 0) u.searchParams.set("source", camp);
     return u.toString();
   } catch(e){ return OFFER_URL; }
 }
@@ -442,7 +452,7 @@ document.addEventListener("DOMContentLoaded", function(){
     a.addEventListener("click", function(e){
       e.preventDefault();
       trackClick();
-      showCtaMsg("Complete 3–5 deals to boost your payout");
+      showCtaMsg("Play 2 games to unlock your Christmas Quiz 🎄");
     });
   });
 
@@ -454,7 +464,7 @@ document.addEventListener("DOMContentLoaded", function(){
       trackClick();
       var nmEl = card.querySelector(".nm");
       var game = nmEl ? nmEl.textContent.replace(/\s*HOT\s*/i, " ").trim() : "this";
-      showCtaMsg("Complete 3–5 deals to unlock the " + game + " offer");
+      showCtaMsg("Play 2 games to unlock " + game + " + the Christmas Quiz 🎄");
     });
   });
 
